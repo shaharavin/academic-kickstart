@@ -2,6 +2,10 @@
   publish = "public"
   command = "hugo"
 
+# Applies to every context (deploy previews and branch deploys too), so Netlify installs Hugo.
+[build.environment]
+  HUGO_VERSION = "0.69.2"
+
 [context.production.environment]
   HUGO_VERSION = "0.69.2"
   HUGO_ENV = "production"
