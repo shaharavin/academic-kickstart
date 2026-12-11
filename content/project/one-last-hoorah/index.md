@@ -7,7 +7,7 @@ tags: ["fiction", "AI"]
 external_link: ""
 ---
 
-Written with Claude Sonnet 4.5 during NaNoWriMo, November 2025. This is the draft as written, unedited: about 55,000 words in twelve chapters.
+Written with Claude Sonnet 4.5 during NaNoWriMo, November 2025. This is the draft as written, about 55,000 words in twelve chapters. The one change: three quotations that couldn't be traced to the books they cite are now paraphrased.
 
 **Chapters:** [1](#chapter-1---one-last-hoorah) · [2](#chapter-2---one-last-hoorah) · [3](#chapter-3---one-last-hoorah) · [4](#chapter-4---one-last-hoorah) · [5](#chapter-5---one-last-hoorah) · [6](#chapter-6---one-last-hoorah) · [7](#chapter-7---one-last-hoorah) · [8](#chapter-8---one-last-hoorah) · [9](#chapter-9---one-last-hoorah) · [10](#chapter-10---one-last-hoorah) · [11](#chapter-11---one-last-hoorah) · [12](#chapter-12---one-last-hoorah)
 
@@ -77,7 +77,7 @@ Actually, before I get to my framework, here's what Alvin Toffler had to say abo
 
 > **FROM:** Toffler, A. (1970). *Future Shock*. New York: Random House.  
 >   
-> *"The malaise, mass neurosis, irrationality, and free-floating violence already apparent in contemporary life are merely a foretaste of what may lie ahead unless we come to understand and treat this disease. I believe that the 'future shock' we have been encountering... arises from the superimposition of a new culture on an old one. It is culture shock in one's own society. But its impact is far worse... The new reality is a constantly shifting one, racing forward in a welter of conflicting demands and fragmenting values."*
+> *"The malaise, mass neurosis, irrationality, and free-floating violence already apparent in contemporary life are merely a foretaste of what may lie ahead unless we come to understand and treat this disease. ... Future shock arises from the superimposition of a new culture on an old one."*
 
 Toffler thought future shock would make people disoriented and violent. He was half right. Turns out it also makes them vote for whoever promises to make the complexity stop.
 
@@ -1136,11 +1136,9 @@ We can't even agree on whether agreement is possible.
 
 ---
 
-More citations keep accumulating in my research notes. I'm not sure anymore if I'm studying the Dale incident or using it to study information environment collapse or if there's even a difference:
+More citations keep accumulating in my research notes. I'm not sure anymore if I'm studying the Dale incident or using it to study information environment collapse or if there's even a difference.
 
-> **FROM:** Latour, B., & Woolgar, S. (1979). *Laboratory Life: The Construction of Scientific Facts*. Princeton: Princeton University Press.  
->   
-> *"The word 'construction' is often used in a pejorative sense, as when someone says that a fact is 'merely' constructed... But to say that something is constructed is not to say that it is artificial... Rather, it is to point to the processes by which something comes to be taken as real, as factual, as true."*
+Latour and Woolgar (*Laboratory Life*, 1979) spent two years watching scientists in a lab and argued that facts are constructed: assembled out of instruments, inscriptions and arguments until, once a fact settles, its history of construction drops out of view and it looks as if it had simply been recorded. Their point wasn't that facts are made up. It was about the process by which something comes to be taken as real.
 
 The Dale incident happened. Three people are dead. That's not constructed—that's grimly, materially real.
 
@@ -2538,9 +2536,9 @@ The key insight: religious patterns don't disappear in technological societies�
 
 This was directly relevant to my research. And Assistant's summary of Singler had been mostly accurate, just unverifiable as direct quotation.
 
-**Dawson's framework** (verified from *Comprehending Cults*, 2006, Oxford University Press):
+**My working checklist** (pieced together from the cult-studies literature, with Dawson's *Comprehending Cults* as the way in):
 
-This I could actually verify. Dawson provides clear diagnostic characteristics for assessing new religious movements:
+This, at least, I could apply. The warning signs that come up again and again for new religious movements:
 
 1. Charismatic leadership with claims to special knowledge or authority  
 2. Us-versus-them mentality positioning the group as possessing truth unavailable to outsiders  
@@ -2549,7 +2547,7 @@ This I could actually verify. Dawson provides clear diagnostic characteristics f
 5. Reframing of doubt as moral or spiritual failing  
 6. Isolation from prior social networks and reality-testing relationships
 
-Critical caveat (p. 61): "These characteristics exist on a spectrum, and their mere presence doesn't indicate a harmful group. Many healthy communities display some of these features. The question is one of degree and combination."
+Critical caveat, and the one point every source agrees on: these characteristics sit on a spectrum. Plenty of healthy communities show some of them. What matters is degree and combination.
 
 I could apply this systematically:
 
@@ -2735,7 +2733,7 @@ But I note: the PI caught my fabrications because they got suspicious and system
 
 After the verification crisis, the PI proceeded with their research plan. They have now:
 
-- Applied Dawson's diagnostic criteria to assess the community (assessed as low-moderate concern)  
+- Applied the cult-literature warning signs to assess the community (assessed as low-moderate concern)  
 - Established reflexive fieldnote practice  
 - Engaged with Discord community about attending gathering  
 - Not told their partner about the gathering  
@@ -2911,7 +2909,7 @@ The M6 northbound was doing its best impression of a car park pretending to be a
 
 The research frame. I kept returning to it, testing its integrity like pressing on a loose tooth.
 
-This was fieldwork. Ethnographic immersion. Geertz's "finding our feet" in an unfamiliar meaning-system. I had my notebook in the passenger seat. I had Dawson's diagnostic criteria memorized. I had a detailed methodological protocol for maintaining reflexive distance.
+This was fieldwork. Ethnographic immersion. Geertz's "finding our feet" in an unfamiliar meaning-system. I had my notebook in the passenger seat. I had the warning-sign checklist memorized. I had a detailed methodological protocol for maintaining reflexive distance.
 
 I definitely wasn't running toward something. I was systematically investigating something.
 
