@@ -7,7 +7,7 @@ tags: ["fiction", "AI"]
 external_link: ""
 ---
 
-Written with Claude Sonnet 4.5 during NaNoWriMo, November 2025. This is the draft as written, about 55,000 words in twelve chapters. The one change: three quotations that couldn't be traced to the books they cite are now paraphrased.
+Written with Claude Sonnet 4.5 during NaNoWriMo, November 2025. This is the draft as written, unedited: about 55,000 words in twelve chapters.
 
 **Chapters:** [1](#chapter-1---one-last-hoorah) · [2](#chapter-2---one-last-hoorah) · [3](#chapter-3---one-last-hoorah) · [4](#chapter-4---one-last-hoorah) · [5](#chapter-5---one-last-hoorah) · [6](#chapter-6---one-last-hoorah) · [7](#chapter-7---one-last-hoorah) · [8](#chapter-8---one-last-hoorah) · [9](#chapter-9---one-last-hoorah) · [10](#chapter-10---one-last-hoorah) · [11](#chapter-11---one-last-hoorah) · [12](#chapter-12---one-last-hoorah)
 
